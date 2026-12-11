@@ -3398,5 +3398,957 @@ window.MNL_PRODUCTS = [
       "Définir une architecture et une expérience",
       "Évaluer le concept avant tout développement réel"
     ]
+  },
+  {
+    "id": "mnl-atelier-1",
+    "name": "MNL LUKALA GT",
+    "division": "Mobilité",
+    "category": "Mobilité",
+    "type": "Coupé électrique grand tourisme",
+    "image": "images/produits/mnl-lukala-gt.svg",
+    "tag": "Mobilité · Collection Atelier Kinshasa",
+    "description": "MNL LUKALA GT est une nouvelle étude de concept : une ligne basse et fluide pour les longs trajets, avec un habitacle en verre dépoli. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Coupé électrique grand tourisme"
+      ],
+      [
+        "Univers",
+        "Mobilité"
+      ],
+      [
+        "Signature du concept",
+        "MNL LUKALA GT — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-2",
+    "name": "MNL MATADI CITY",
+    "division": "Mobilité",
+    "category": "Mobilité",
+    "type": "Citadine électrique compacte",
+    "image": "images/produits/mnl-matadi-city.svg",
+    "tag": "Mobilité · Collection Atelier Kinshasa",
+    "description": "MNL MATADI CITY est une nouvelle étude de concept : un format agile pensé pour Kinshasa, facile à garer et sobre en énergie. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Citadine électrique compacte"
+      ],
+      [
+        "Univers",
+        "Mobilité"
+      ],
+      [
+        "Signature du concept",
+        "MNL MATADI CITY — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-3",
+    "name": "MNL FLEUVE S",
+    "division": "Mobilité",
+    "category": "Mobilité",
+    "type": "Bateau électrique de plaisance",
+    "image": "images/produits/mnl-fleuve-s.svg",
+    "tag": "Mobilité · Collection Atelier Kinshasa",
+    "description": "MNL FLEUVE S est une nouvelle étude de concept : une coque silencieuse pour le fleuve Congo, pont en matériaux clairs et cuivre. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Bateau électrique de plaisance"
+      ],
+      [
+        "Univers",
+        "Mobilité"
+      ],
+      [
+        "Signature du concept",
+        "MNL FLEUVE S — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-4",
+    "name": "MNL RAIL KIVU",
+    "division": "Mobilité",
+    "category": "Mobilité",
+    "type": "Train régional panoramique",
+    "image": "images/produits/mnl-rail-kivu.svg",
+    "tag": "Mobilité · Collection Atelier Kinshasa",
+    "description": "MNL RAIL KIVU est une nouvelle étude de concept : des voitures vitrées pour relier les villes et admirer les paysages des Grands Lacs. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Train régional panoramique"
+      ],
+      [
+        "Univers",
+        "Mobilité"
+      ],
+      [
+        "Signature du concept",
+        "MNL RAIL KIVU — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-5",
+    "name": "MNL ORBIT ONE",
+    "division": "Aérospatial",
+    "category": "Aérospatial",
+    "type": "Capsule orbitale de recherche",
+    "image": "images/produits/mnl-orbit-one.svg",
+    "tag": "Aérospatial · Collection Atelier Kinshasa",
+    "description": "MNL ORBIT ONE est une nouvelle étude de concept : un module compact d'observation, coque graphite et anneaux cuivrés. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Capsule orbitale de recherche"
+      ],
+      [
+        "Univers",
+        "Aérospatial"
+      ],
+      [
+        "Signature du concept",
+        "MNL ORBIT ONE — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-6",
+    "name": "MNL SKY TAXI",
+    "division": "Aérospatial",
+    "category": "Aérospatial",
+    "type": "Taxi aérien électrique",
+    "image": "images/produits/mnl-sky-taxi.svg",
+    "tag": "Aérospatial · Collection Atelier Kinshasa",
+    "description": "MNL SKY TAXI est une nouvelle étude de concept : un appareil à décollage vertical pour traverser la ville sans embouteillages. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Taxi aérien électrique"
+      ],
+      [
+        "Univers",
+        "Aérospatial"
+      ],
+      [
+        "Signature du concept",
+        "MNL SKY TAXI — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-7",
+    "name": "MNL AERION CARGO",
+    "division": "Aérospatial",
+    "category": "Aérospatial",
+    "type": "Avion-cargo électrique",
+    "image": "images/produits/mnl-aerion-cargo.svg",
+    "tag": "Aérospatial · Collection Atelier Kinshasa",
+    "description": "MNL AERION CARGO est une nouvelle étude de concept : une soute généreuse et des ailes sobres pour le fret régional. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Avion-cargo électrique"
+      ],
+      [
+        "Univers",
+        "Aérospatial"
+      ],
+      [
+        "Signature du concept",
+        "MNL AERION CARGO — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-8",
+    "name": "MNL SAT KINSHASA",
+    "division": "Aérospatial",
+    "category": "Aérospatial",
+    "type": "Satellite d'observation",
+    "image": "images/produits/mnl-sat-kinshasa.svg",
+    "tag": "Aérospatial · Collection Atelier Kinshasa",
+    "description": "MNL SAT KINSHASA est une nouvelle étude de concept : un œil orbital pour la météo, les forêts et les fleuves. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Satellite d'observation"
+      ],
+      [
+        "Univers",
+        "Aérospatial"
+      ],
+      [
+        "Signature du concept",
+        "MNL SAT KINSHASA — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-9",
+    "name": "MNL ONE FOLD",
+    "division": "Numérique",
+    "category": "Numérique",
+    "type": "Téléphone pliable",
+    "image": "images/produits/mnl-one-fold.svg",
+    "tag": "Numérique · Collection Atelier Kinshasa",
+    "description": "MNL ONE FOLD est une nouvelle étude de concept : un écran qui se déplie en tablette, charnière cuivrée et dos sauge. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Téléphone pliable"
+      ],
+      [
+        "Univers",
+        "Numérique"
+      ],
+      [
+        "Signature du concept",
+        "MNL ONE FOLD — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-10",
+    "name": "MNL PULSE WATCH",
+    "division": "Numérique",
+    "category": "Numérique",
+    "type": "Montre connectée santé",
+    "image": "images/produits/mnl-pulse-watch.svg",
+    "tag": "Numérique · Collection Atelier Kinshasa",
+    "description": "MNL PULSE WATCH est une nouvelle étude de concept : un boîtier fin qui suit le cœur, le sommeil et l'activité. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Montre connectée santé"
+      ],
+      [
+        "Univers",
+        "Numérique"
+      ],
+      [
+        "Signature du concept",
+        "MNL PULSE WATCH — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-11",
+    "name": "MNL TAB ATELIER",
+    "division": "Numérique",
+    "category": "Numérique",
+    "type": "Tablette de création",
+    "image": "images/produits/mnl-tab-atelier.svg",
+    "tag": "Numérique · Collection Atelier Kinshasa",
+    "description": "MNL TAB ATELIER est une nouvelle étude de concept : une surface de dessin précise pour les designers et les écoliers. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Tablette de création"
+      ],
+      [
+        "Univers",
+        "Numérique"
+      ],
+      [
+        "Signature du concept",
+        "MNL TAB ATELIER — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-12",
+    "name": "MNL IA HOME BOX",
+    "division": "Numérique",
+    "category": "Numérique",
+    "type": "Assistant domestique holographique",
+    "image": "images/produits/mnl-ia-home-box.svg",
+    "tag": "Numérique · Collection Atelier Kinshasa",
+    "description": "MNL IA HOME BOX est une nouvelle étude de concept : une petite sphère qui projette un assistant lumineux dans la maison. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Assistant domestique holographique"
+      ],
+      [
+        "Univers",
+        "Numérique"
+      ],
+      [
+        "Signature du concept",
+        "MNL IA HOME BOX — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-13",
+    "name": "MNL ATLAS MINI",
+    "division": "Robotique",
+    "category": "Robotique",
+    "type": "Robot compagnon familial",
+    "image": "images/produits/mnl-atlas-mini.svg",
+    "tag": "Robotique · Collection Atelier Kinshasa",
+    "description": "MNL ATLAS MINI est une nouvelle étude de concept : un petit humanoïde doux qui aide, rappelle et apprend avec la famille. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Robot compagnon familial"
+      ],
+      [
+        "Univers",
+        "Robotique"
+      ],
+      [
+        "Signature du concept",
+        "MNL ATLAS MINI — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-14",
+    "name": "MNL FORGE ARM",
+    "division": "Robotique",
+    "category": "Robotique",
+    "type": "Bras robotique d'atelier",
+    "image": "images/produits/mnl-forge-arm.svg",
+    "tag": "Robotique · Collection Atelier Kinshasa",
+    "description": "MNL FORGE ARM est une nouvelle étude de concept : un bras précis pour les ateliers, la soudure fine et l'assemblage. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Bras robotique d'atelier"
+      ],
+      [
+        "Univers",
+        "Robotique"
+      ],
+      [
+        "Signature du concept",
+        "MNL FORGE ARM — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-15",
+    "name": "MNL AGRI BOT",
+    "division": "Robotique",
+    "category": "Robotique",
+    "type": "Robot agricole",
+    "image": "images/produits/mnl-agri-bot.svg",
+    "tag": "Robotique · Collection Atelier Kinshasa",
+    "description": "MNL AGRI BOT est une nouvelle étude de concept : un robot des champs qui sème, surveille et économise l'eau. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Robot agricole"
+      ],
+      [
+        "Univers",
+        "Robotique"
+      ],
+      [
+        "Signature du concept",
+        "MNL AGRI BOT — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-16",
+    "name": "MNL MEDI CARE",
+    "division": "Robotique",
+    "category": "Robotique",
+    "type": "Robot d'assistance médicale",
+    "image": "images/produits/mnl-medi-care.svg",
+    "tag": "Robotique · Collection Atelier Kinshasa",
+    "description": "MNL MEDI CARE est une nouvelle étude de concept : un aide-soignant robotique pour les hôpitaux et les maisons de santé. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Robot d'assistance médicale"
+      ],
+      [
+        "Univers",
+        "Robotique"
+      ],
+      [
+        "Signature du concept",
+        "MNL MEDI CARE — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-17",
+    "name": "MNL SOLEIL WALL",
+    "division": "Énergie",
+    "category": "Énergie",
+    "type": "Mur solaire domestique",
+    "image": "images/produits/mnl-soleil-wall.svg",
+    "tag": "Énergie · Collection Atelier Kinshasa",
+    "description": "MNL SOLEIL WALL est une nouvelle étude de concept : des panneaux élégants qui habillent la maison et produisent son électricité. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Mur solaire domestique"
+      ],
+      [
+        "Univers",
+        "Énergie"
+      ],
+      [
+        "Signature du concept",
+        "MNL SOLEIL WALL — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-18",
+    "name": "MNL POWER VAULT X",
+    "division": "Énergie",
+    "category": "Énergie",
+    "type": "Batterie domestique grande capacité",
+    "image": "images/produits/mnl-power-vault-x.svg",
+    "tag": "Énergie · Collection Atelier Kinshasa",
+    "description": "MNL POWER VAULT X est une nouvelle étude de concept : un coffre d'énergie design pour garder la lumière jour et nuit. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Batterie domestique grande capacité"
+      ],
+      [
+        "Univers",
+        "Énergie"
+      ],
+      [
+        "Signature du concept",
+        "MNL POWER VAULT X — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-19",
+    "name": "MNL VENT RIVER",
+    "division": "Énergie",
+    "category": "Énergie",
+    "type": "Éolienne fluviale",
+    "image": "images/produits/mnl-vent-river.svg",
+    "tag": "Énergie · Collection Atelier Kinshasa",
+    "description": "MNL VENT RIVER est une nouvelle étude de concept : une turbine douce installée près des fleuves, discrète et silencieuse. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Éolienne fluviale"
+      ],
+      [
+        "Univers",
+        "Énergie"
+      ],
+      [
+        "Signature du concept",
+        "MNL VENT RIVER — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-20",
+    "name": "MNL HYDRO POD",
+    "division": "Énergie",
+    "category": "Énergie",
+    "type": "Micro-centrale hydroélectrique",
+    "image": "images/produits/mnl-hydro-pod.svg",
+    "tag": "Énergie · Collection Atelier Kinshasa",
+    "description": "MNL HYDRO POD est une nouvelle étude de concept : une capsule qui transforme le courant des rivières en électricité locale. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Micro-centrale hydroélectrique"
+      ],
+      [
+        "Univers",
+        "Énergie"
+      ],
+      [
+        "Signature du concept",
+        "MNL HYDRO POD — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-21",
+    "name": "MNL MAISON VERRE",
+    "division": "Habitat & lifestyle",
+    "category": "Habitat & lifestyle",
+    "type": "Maison modulaire en verre",
+    "image": "images/produits/mnl-maison-verre.svg",
+    "tag": "Habitat & lifestyle · Collection Atelier Kinshasa",
+    "description": "MNL MAISON VERRE est une nouvelle étude de concept : des modules lumineux qui s'assemblent comme un jeu de construction. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Maison modulaire en verre"
+      ],
+      [
+        "Univers",
+        "Habitat & lifestyle"
+      ],
+      [
+        "Signature du concept",
+        "MNL MAISON VERRE — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-22",
+    "name": "MNL LAMPE PRISME",
+    "division": "Habitat & lifestyle",
+    "category": "Habitat & lifestyle",
+    "type": "Lampe sculpturale",
+    "image": "images/produits/mnl-lampe-prisme.svg",
+    "tag": "Habitat & lifestyle · Collection Atelier Kinshasa",
+    "description": "MNL LAMPE PRISME est une nouvelle étude de concept : une lumière chaude qui traverse un prisme de verre dépoli. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Lampe sculpturale"
+      ],
+      [
+        "Univers",
+        "Habitat & lifestyle"
+      ],
+      [
+        "Signature du concept",
+        "MNL LAMPE PRISME — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-23",
+    "name": "MNL FAUTEUIL KUBA",
+    "division": "Habitat & lifestyle",
+    "category": "Habitat & lifestyle",
+    "type": "Fauteuil design",
+    "image": "images/produits/mnl-fauteuil-kuba.svg",
+    "tag": "Habitat & lifestyle · Collection Atelier Kinshasa",
+    "description": "MNL FAUTEUIL KUBA est une nouvelle étude de concept : des motifs inspirés des tissus kuba, bois clair et tissu sauge. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Fauteuil design"
+      ],
+      [
+        "Univers",
+        "Habitat & lifestyle"
+      ],
+      [
+        "Signature du concept",
+        "MNL FAUTEUIL KUBA — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-24",
+    "name": "MNL CUISINE SOLAIRE",
+    "division": "Habitat & lifestyle",
+    "category": "Habitat & lifestyle",
+    "type": "Cuisine solaire familiale",
+    "image": "images/produits/mnl-cuisine-solaire.svg",
+    "tag": "Habitat & lifestyle · Collection Atelier Kinshasa",
+    "description": "MNL CUISINE SOLAIRE est une nouvelle étude de concept : un foyer solaire propre pour cuisiner sans charbon. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Cuisine solaire familiale"
+      ],
+      [
+        "Univers",
+        "Habitat & lifestyle"
+      ],
+      [
+        "Signature du concept",
+        "MNL CUISINE SOLAIRE — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-25",
+    "name": "MNL ECHO BUDS PRO",
+    "division": "Image & audio",
+    "category": "Image & audio",
+    "type": "Écouteurs sans fil",
+    "image": "images/produits/mnl-echo-buds-pro.svg",
+    "tag": "Image & audio · Collection Atelier Kinshasa",
+    "description": "MNL ECHO BUDS PRO est une nouvelle étude de concept : un son clair, un boîtier ivoire et des touches cuivrées. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Écouteurs sans fil"
+      ],
+      [
+        "Univers",
+        "Image & audio"
+      ],
+      [
+        "Signature du concept",
+        "MNL ECHO BUDS PRO — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-26",
+    "name": "MNL CINEMA WALL",
+    "division": "Image & audio",
+    "category": "Image & audio",
+    "type": "Écran mural cinéma",
+    "image": "images/produits/mnl-cinema-wall.svg",
+    "tag": "Image & audio · Collection Atelier Kinshasa",
+    "description": "MNL CINEMA WALL est une nouvelle étude de concept : un grand écran fin qui devient tableau quand il s'éteint. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Écran mural cinéma"
+      ],
+      [
+        "Univers",
+        "Image & audio"
+      ],
+      [
+        "Signature du concept",
+        "MNL CINEMA WALL — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-27",
+    "name": "MNL PHOTO LUMEN",
+    "division": "Image & audio",
+    "category": "Image & audio",
+    "type": "Appareil photo conceptuel",
+    "image": "images/produits/mnl-photo-lumen.svg",
+    "tag": "Image & audio · Collection Atelier Kinshasa",
+    "description": "MNL PHOTO LUMEN est une nouvelle étude de concept : un boîtier rétro-futuriste pour les photographes de rue. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Appareil photo conceptuel"
+      ],
+      [
+        "Univers",
+        "Image & audio"
+      ],
+      [
+        "Signature du concept",
+        "MNL PHOTO LUMEN — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-atelier-28",
+    "name": "MNL SONO BAOBAB",
+    "division": "Image & audio",
+    "category": "Image & audio",
+    "type": "Enceinte sculpturale",
+    "image": "images/produits/mnl-sono-baobab.svg",
+    "tag": "Image & audio · Collection Atelier Kinshasa",
+    "description": "MNL SONO BAOBAB est une nouvelle étude de concept : une enceinte en forme de baobab qui diffuse le son à 360 degrés. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Enceinte sculpturale"
+      ],
+      [
+        "Univers",
+        "Image & audio"
+      ],
+      [
+        "Signature du concept",
+        "MNL SONO BAOBAB — cachet industriel MNL INDUSTRIE"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
   }
 ];

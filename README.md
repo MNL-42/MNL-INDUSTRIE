@@ -4,7 +4,7 @@ Maison indépendante de design et d'innovation fondée par MANASSE NTAMBWA, PDG 
 
 **Site et catalogue :** https://github.com/MNL-42/MNL-INDUSTRIE — ouvrez `index.html` pour l'accueil, `products.html` pour le catalogue, `promo.html` pour les affiches et vidéos promotionnelles, `videos.html` pour les films du studio.
 
-Le site présente 100 références conceptuelles dans sept univers de marque : Mobilité, Aérospatial, Numérique, Robotique, Énergie, Habitat & lifestyle, Image & audio.
+Le site présente 128 références conceptuelles dans sept univers de marque : Mobilité, Aérospatial, Numérique, Robotique, Énergie, Habitat & lifestyle, Image & audio.
 
 ## Nouveautés
 Huit nouveaux concepts rejoignent le catalogue : KIVU RIDE X, MNL CARGO WING, MNL ECHO SPHERE, MNL SOLAR HABITAT, MNL CARE ATLAS, MNL RIVER POD, MNL VISION AIR et MNL HOME VAULT. Une page Promotion présente les affiches et les films de la collection.

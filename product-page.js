@@ -21,6 +21,8 @@
   visual.hidden = false;
   visual.alt = 'Étude visuelle du concept ' + p.name;
   $('description').textContent = p.description;
+  const waBtn = $('product-whatsapp');
+  if (waBtn) waBtn.href = 'https://wa.me/243846464895?text=' + encodeURIComponent('Bonjour MNL INDUSTRIE, je souhaite des renseignements sur le concept ' + p.name + '.');
   $('specs').innerHTML = (p.specs || []).map(x => '<div><span>' + x[0] + '</span><b>' + x[1] + '</b></div>').join('');
   $('related').innerHTML = all.filter(x => x.division === p.division && x.id !== p.id).slice(0, 4)
     .map(x => '<a href="product.html?id=' + encodeURIComponent(x.id) + '">' + x.name + ' ↗</a>').join('')

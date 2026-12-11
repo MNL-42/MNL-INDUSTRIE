@@ -343,3 +343,24 @@ footer{background:rgba(201,214,199,.34);border-top:1px solid rgba(255,255,255,.6
 @media(max-width:800px){.promo-media-grid,.new-concepts-media{grid-template-columns:1fr}.industrial-stamp{width:84px;height:84px;font-size:.5rem}.hero .industrial-stamp{top:84px}.root-media-frame.video-frame{aspect-ratio:9/13}}
 @media(prefers-reduced-motion:reduce){.root-media-frame,.industrial-stamp{transition:none!important;animation:none!important}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.root-media-frame,.industrial-stamp,.root-video-waiting{background:rgba(251,248,241,.96)}}
+
+/* Nouveau logo, WhatsApp et interface légère — 2026-12-11 */
+.logo-img{width:158px;height:auto;max-height:52px;object-fit:contain;display:block;filter:drop-shadow(0 8px 18px rgba(74,64,48,.18))}
+.logo:focus-visible,.footer-logo:focus-visible,.whatsapp-float:focus-visible,.whatsapp-btn:focus-visible,.footer-whatsapp a:focus-visible{outline:3px solid #b8734a;outline-offset:3px}
+.footer-logo{display:inline-block;background:rgba(251,248,241,.62);border:1px solid rgba(255,255,255,.85);border-radius:18px;padding:8px 12px;box-shadow:0 16px 38px rgba(74,64,48,.16),inset 0 1px 0 #fff;backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%)}
+.footer-logo img{width:164px;height:auto;display:block}
+.footer-whatsapp{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:92px;color:#454a41}
+.footer-whatsapp a{font-weight:800;color:#315c3a;text-decoration:underline;text-underline-offset:3px}
+.whatsapp-float{position:fixed;right:16px;bottom:16px;z-index:80;display:flex;align-items:center;gap:10px;padding:11px 16px 11px 12px;border-radius:999px;color:#12351c;background:linear-gradient(145deg,rgba(246,255,247,.88),rgba(201,230,205,.78));border:1px solid rgba(255,255,255,.9);box-shadow:0 20px 46px rgba(38,77,48,.28),inset 0 1px 0 #fff;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);font-weight:800;line-height:1.05;text-decoration:none}
+.whatsapp-float small{display:block;font-size:.78rem;font-weight:700;color:#315c3a;margin-top:2px}
+.whatsapp-icon{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#25d366;color:#fff;font-size:22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 8px 20px rgba(37,211,102,.35)}
+.whatsapp-float:hover{transform:translateY(-2px)}
+.whatsapp-btn{background:linear-gradient(145deg,#2ee06f,#1eb856)!important;color:#fff!important;border-color:rgba(255,255,255,.75)!important;box-shadow:0 16px 36px rgba(30,184,86,.32),inset 0 1px 0 rgba(255,255,255,.65)!important}
+.contact-whatsapp,.promo-whatsapp{display:grid;gap:14px;justify-items:start;padding:28px;border-radius:26px;background:linear-gradient(145deg,rgba(251,248,241,.78),rgba(201,214,199,.55));border:1px solid rgba(255,255,255,.85);box-shadow:0 24px 60px rgba(74,64,48,.18),inset 0 1px 0 #fff;backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%)}
+.contact-whatsapp h2,.promo-whatsapp h2{margin:0;color:var(--graphite,#24241f)}
+.contact-whatsapp p,.promo-whatsapp p{margin:0;color:#454a41;max-width:62ch}
+.root-media-frame.video-frame{aspect-ratio:16/9;max-height:560px}
+img{max-width:100%}
+@media(max-width:640px){.logo-img{width:132px}.whatsapp-float{right:12px;bottom:12px;padding:9px 13px 9px 9px}.whatsapp-icon{width:36px;height:36px}.footer-whatsapp{padding-bottom:104px}.contact-whatsapp,.promo-whatsapp{padding:20px}}
+@media(prefers-reduced-motion:reduce){.whatsapp-float{transition:none!important}.whatsapp-float:hover{transform:none}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.footer-logo,.whatsapp-float,.contact-whatsapp,.promo-whatsapp{background:rgba(251,248,241,.97)}}

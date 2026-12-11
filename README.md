@@ -36,3 +36,10 @@ Manassé : télécharge les images et vidéos envoyées, puis mets ces 8 fichier
 - `produit-mnl-sono-baobab.webp`
 
 Le site est déjà relié à ces fichiers : dès qu'ils sont à la racine, l'affiche collection apparaît dans le hero de l'accueil, l'affiche nouveaux concepts dans la section Nouveaux concepts et le catalogue, les deux affiches en grand et les deux vidéos en lecteur sur les pages Promotion et Vidéos, et les quatre images produits sur les cartes et fiches de MNL LUKALA GT, MNL ATLAS MINI, MNL SOLEIL WALL et MNL SONO BAOBAB. Aucun autre changement de code n'est nécessaire. Tant qu'un fichier n'est pas encore uploadé, le site affiche automatiquement le visuel de repli déjà présent dans le dépôt, sans image ni vidéo cassée.
+
+
+## Contact WhatsApp
+Renseignements : 084 646 4895 — https://wa.me/243846464895
+
+## Fichiers légers à mettre à la racine
+Utiliser les versions légères des 8 fichiers images/vidéos (mêmes noms) pour un chargement rapide sur mobile.

@@ -316,3 +316,30 @@ footer{background:rgba(201,214,199,.34);border-top:1px solid rgba(255,255,255,.6
 .product:hover,.division:hover,.btn:hover{transform:none}
 }
 
+
+
+/* === Vraies images et vidéos à la racine du dépôt === */
+.hero-bg{background-image:linear-gradient(90deg,rgba(246,241,231,.96) 0%,rgba(246,241,231,.84) 38%,rgba(201,214,199,.28) 74%,rgba(246,241,231,.10) 100%),linear-gradient(0deg,#f6f1e7 0%,transparent 30%),url('affiche-mnl-industrie-collection.webp'),url('hero-car.webp');background-size:cover,cover,cover,cover;background-position:center,center,center 32%,center 54%}
+.catalog-hero .hero-bg{background-image:linear-gradient(90deg,rgba(246,241,231,.95),rgba(246,241,231,.72) 55%,rgba(246,241,231,.18)),url('affiche-mnl-industrie-nouveaux-concepts.webp'),url('aerion-jet.webp');background-size:cover,cover,cover;background-position:center,center 30%,center}
+.root-media-frame{position:relative;overflow:hidden;border-radius:22px;background:linear-gradient(145deg,rgba(255,252,245,.72),rgba(201,214,199,.42));border:1px solid rgba(255,255,255,.78);box-shadow:0 24px 60px rgba(74,64,48,.20),inset 0 1px 0 #fff;backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%)}
+.root-media-frame>img,.root-media-frame>video{display:block;width:100%;height:100%;object-fit:cover;background:linear-gradient(145deg,#e7ddcb,#c9d6c7)}
+.root-media-frame.poster-frame>img{aspect-ratio:2/3;object-fit:contain}
+.root-media-frame.video-frame{aspect-ratio:9/14;max-height:720px}
+.root-media-frame.video-frame>video,.root-media-frame.video-frame>.root-video-fallback{width:100%;height:100%;object-fit:cover}
+.root-media-frame.video-frame>.root-video-fallback{display:block}
+.root-media-frame [hidden]{display:none!important}
+.industrial-stamp{position:absolute;top:14px;right:14px;z-index:4;display:grid;place-items:center;width:104px;height:104px;padding:10px;border:2px solid rgba(184,115,74,.92);border-radius:50%;color:#7c4a2d;background:rgba(246,241,231,.72);box-shadow:inset 0 0 0 5px rgba(246,241,231,.45),inset 0 0 0 7px rgba(184,115,74,.45),0 14px 34px rgba(74,64,48,.22);backdrop-filter:blur(10px) saturate(150%);-webkit-backdrop-filter:blur(10px) saturate(150%);font-size:.58rem;font-weight:800;line-height:1.25;letter-spacing:.12em;text-align:center;text-transform:uppercase;transform:rotate(7deg);pointer-events:none}
+.industrial-stamp.small{width:78px;height:78px;top:10px;right:10px;font-size:.46rem}
+.hero .industrial-stamp{top:96px;right:max(18px,calc((100vw - var(--max,1200px))/2 + 18px))}
+.root-video-waiting{position:absolute;left:14px;right:14px;bottom:14px;z-index:4;padding:12px 14px;border-radius:16px;color:#454a41;background:rgba(251,248,241,.78);border:1px solid rgba(255,255,255,.82);box-shadow:0 14px 36px rgba(74,64,48,.18);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);font-size:.9rem}
+.promo-media-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.promo-media-card{display:grid;gap:16px;align-content:start}
+.promo-media-card h2{margin:0;color:var(--graphite,#24241f)}
+.promo-media-card p{margin:0;color:var(--muted,#5d6358)}
+.new-concepts-media{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:center;margin-top:28px}
+.new-concepts-media .root-media-frame{max-height:680px}
+.detail-visual{position:relative}
+.detail-visual img{width:100%;height:auto;border-radius:22px;border:1px solid rgba(255,255,255,.78);box-shadow:0 24px 60px rgba(74,64,48,.20)}
+@media(max-width:800px){.promo-media-grid,.new-concepts-media{grid-template-columns:1fr}.industrial-stamp{width:84px;height:84px;font-size:.5rem}.hero .industrial-stamp{top:84px}.root-media-frame.video-frame{aspect-ratio:9/13}}
+@media(prefers-reduced-motion:reduce){.root-media-frame,.industrial-stamp{transition:none!important;animation:none!important}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.root-media-frame,.industrial-stamp,.root-video-waiting{background:rgba(251,248,241,.96)}}

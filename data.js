@@ -3406,6 +3406,8 @@ window.MNL_PRODUCTS = [
     "category": "Mobilité",
     "type": "Coupé électrique grand tourisme",
     "image": "images/produits/mnl-lukala-gt.svg",
+    "imageRoot": "produit-mnl-lukala-gt.webp",
+    "imageFallback": "images/produits/mnl-lukala-gt.svg",
     "tag": "Mobilité · Collection Atelier Kinshasa",
     "description": "MNL LUKALA GT est une nouvelle étude de concept : une ligne basse et fluide pour les longs trajets, avec un habitacle en verre dépoli. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
     "specs": [
@@ -3814,6 +3816,8 @@ window.MNL_PRODUCTS = [
     "category": "Robotique",
     "type": "Robot compagnon familial",
     "image": "images/produits/mnl-atlas-mini.svg",
+    "imageRoot": "produit-mnl-atlas-mini.webp",
+    "imageFallback": "images/produits/mnl-atlas-mini.svg",
     "tag": "Robotique · Collection Atelier Kinshasa",
     "description": "MNL ATLAS MINI est une nouvelle étude de concept : un petit humanoïde doux qui aide, rappelle et apprend avec la famille. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
     "specs": [
@@ -3950,6 +3954,8 @@ window.MNL_PRODUCTS = [
     "category": "Énergie",
     "type": "Mur solaire domestique",
     "image": "images/produits/mnl-soleil-wall.svg",
+    "imageRoot": "produit-mnl-soleil-wall.webp",
+    "imageFallback": "images/produits/mnl-soleil-wall.svg",
     "tag": "Énergie · Collection Atelier Kinshasa",
     "description": "MNL SOLEIL WALL est une nouvelle étude de concept : des panneaux élégants qui habillent la maison et produisent son électricité. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
     "specs": [
@@ -4324,6 +4330,8 @@ window.MNL_PRODUCTS = [
     "category": "Image & audio",
     "type": "Enceinte sculpturale",
     "image": "images/produits/mnl-sono-baobab.svg",
+    "imageRoot": "produit-mnl-sono-baobab.webp",
+    "imageFallback": "images/produits/mnl-sono-baobab.svg",
     "tag": "Image & audio · Collection Atelier Kinshasa",
     "description": "MNL SONO BAOBAB est une nouvelle étude de concept : une enceinte en forme de baobab qui diffuse le son à 360 degrés. Dessinée aux couleurs ivoire, sauge, cuivre et graphite de la Maison MNL, avec le cachet industriel MNL INDUSTRIE, cette proposition reste une piste de conception : dimensions, performances, matériaux et contraintes devront être définis et validés avant toute réalisation.",
     "specs": [

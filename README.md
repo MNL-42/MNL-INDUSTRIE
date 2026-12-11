@@ -7,7 +7,7 @@ Maison indépendante de design et d'innovation fondée par MANASSE NTAMBWA, PDG 
 Le site présente 128 références conceptuelles dans sept univers de marque : Mobilité, Aérospatial, Numérique, Robotique, Énergie, Habitat & lifestyle, Image & audio.
 
 ## Nouveautés
-Huit nouveaux concepts rejoignent le catalogue : KIVU RIDE X, MNL CARGO WING, MNL ECHO SPHERE, MNL SOLAR HABITAT, MNL CARE ATLAS, MNL RIVER POD, MNL VISION AIR et MNL HOME VAULT. Une page Promotion présente les affiches et les films de la collection.
+128 concepts au total, dont 28 nouvelles marchandises de la Collection Atelier Kinshasa, chacune avec son image et le cachet industriel « MNL INDUSTRIE — CONCEPT NON VENDU ». Une page Promotion présente les affiches et les films de la collection.
 
 ## Expérience
 - Navigation inférieure flottante en verre dépoli.
@@ -21,3 +21,18 @@ Ajouter le fichier `pdg.png` à la racine du dépôt. La page Maison MNL le dét
 
 ## Transparence
 Les références sont des études de design et concepts de présentation. Elles ne sont pas annoncées comme des produits fabriqués, certifiés ou disponibles à l'achat.
+
+## Images et vidéos à mettre à la racine du dépôt
+
+Manassé : télécharge les images et vidéos envoyées, puis mets ces 8 fichiers **à la racine du dépôt**, avec exactement ces noms, sans les renommer :
+
+- `affiche-mnl-industrie-collection.webp`
+- `affiche-mnl-industrie-nouveaux-concepts.webp`
+- `video-mnl-industrie-lancement.mp4`
+- `video-mnl-industrie-nouveaux-concepts.mp4`
+- `produit-mnl-lukala-gt.webp`
+- `produit-mnl-atlas-mini.webp`
+- `produit-mnl-soleil-wall.webp`
+- `produit-mnl-sono-baobab.webp`
+
+Le site est déjà relié à ces fichiers : dès qu'ils sont à la racine, l'affiche collection apparaît dans le hero de l'accueil, l'affiche nouveaux concepts dans la section Nouveaux concepts et le catalogue, les deux affiches en grand et les deux vidéos en lecteur sur les pages Promotion et Vidéos, et les quatre images produits sur les cartes et fiches de MNL LUKALA GT, MNL ATLAS MINI, MNL SOLEIL WALL et MNL SONO BAOBAB. Aucun autre changement de code n'est nécessaire. Tant qu'un fichier n'est pas encore uploadé, le site affiche automatiquement le visuel de repli déjà présent dans le dépôt, sans image ni vidéo cassée.

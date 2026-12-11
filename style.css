@@ -364,3 +364,99 @@ img{max-width:100%}
 @media(max-width:640px){.logo-img{width:132px}.whatsapp-float{right:12px;bottom:12px;padding:9px 13px 9px 9px}.whatsapp-icon{width:36px;height:36px}.footer-whatsapp{padding-bottom:104px}.contact-whatsapp,.promo-whatsapp{padding:20px}}
 @media(prefers-reduced-motion:reduce){.whatsapp-float{transition:none!important}.whatsapp-float:hover{transform:none}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.footer-logo,.whatsapp-float,.contact-whatsapp,.promo-whatsapp{background:rgba(251,248,241,.97)}}
+
+
+/* === MNL INDUSTRIE — direction artistique NOCTURNE / GLASS FUTURE === */
+:root{
+ --bg:#06111f;--surface:#0b1c30;--surface2:#102943;
+ --line:rgba(119,194,255,.22);--ink:#edf6ff;--muted:#a9bfd3;
+ --gold:#e7b86f;--gold2:#ffe0a6;--max:1280px;
+ --glass:rgba(10,31,53,.58);--glass-border:rgba(147,207,255,.28);
+ --glass-shadow:0 24px 70px rgba(0,8,22,.38),inset 0 1px 0 rgba(255,255,255,.12);
+ --copper:#e7b86f;--sage:#48b9ff;--sage-deep:#8bd5ff;--graphite:#f0f7ff;
+}
+html{background:#06111f;color-scheme:dark}
+body{background:radial-gradient(ellipse at 12% 12%,rgba(0,133,255,.17),transparent 34%),radial-gradient(ellipse at 88% 24%,rgba(255,174,83,.10),transparent 30%),#06111f;color:var(--ink)}
+body:before{opacity:.12;background-image:linear-gradient(135deg,rgba(121,195,255,.13) 1px,transparent 1px);background-size:46px 46px}
+.site-header,header{background:rgba(4,14,27,.76);border-bottom:1px solid rgba(115,190,255,.18);backdrop-filter:blur(24px) saturate(155%);-webkit-backdrop-filter:blur(24px) saturate(155%)}
+.site-header.header-scrolled,header.header-scrolled{background:rgba(4,14,27,.96);border-color:rgba(115,190,255,.28)}
+.navlinks a{color:#c6d9ea}.navlinks a:hover,.navlinks a.active{color:#9bdcff}
+.navlinks a:after{background:linear-gradient(90deg,#35aaff,#f3bd75)}
+.nav-action{border-color:rgba(107,190,255,.52);color:#c9eaff;background:rgba(27,113,177,.10)}
+.nav-action:hover{background:rgba(45,159,235,.16);border-color:#9bdcff}
+.logo-img{filter:drop-shadow(0 0 16px rgba(64,174,255,.22))}
+.hero{background:#06111f}
+.hero-bg{background-image:linear-gradient(90deg,rgba(3,12,25,.94) 0%,rgba(3,15,30,.78) 40%,rgba(3,15,30,.18) 100%),linear-gradient(0deg,#06111f 0%,transparent 34%),url('affiche-mnl-industrie-collection.webp');background-size:cover;background-position:center 34%;filter:saturate(.88) brightness(.68)}
+.hero-vignette{background:linear-gradient(110deg,rgba(0,113,210,.08),transparent 48%,rgba(235,174,92,.10))}
+.hero-inner{background:linear-gradient(135deg,rgba(9,34,59,.58),rgba(7,22,39,.32));border:1px solid rgba(151,213,255,.28);border-radius:26px;box-shadow:0 28px 80px rgba(0,8,22,.30),inset 0 1px 0 rgba(255,255,255,.16);backdrop-filter:blur(18px) saturate(145%);-webkit-backdrop-filter:blur(18px) saturate(145%)}
+.hero h1,.hero h1 span{color:#f4f9ff;-webkit-text-fill-color:initial}
+.hero h1 span{background:linear-gradient(90deg,#f6fbff,#79caff 65%,#f2c17c);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-tagline{color:#ffd99c}.hero p{color:#c5d8e9}
+.eyebrow,.kicker{color:#8ed5ff}.eyebrow:before{background:#65c4ff}
+.hero-caption{color:#a7d8f6}
+.industrial-stamp{color:#ffdda5;background:rgba(6,23,41,.70);border-color:rgba(255,204,133,.78);box-shadow:inset 0 0 0 5px rgba(6,23,41,.45),inset 0 0 0 7px rgba(255,204,133,.3),0 14px 34px rgba(0,8,22,.32)}
+.category-band{background:rgba(7,24,42,.78);border-block:1px solid rgba(119,194,255,.2)}
+.category-track a{color:#8ed5ff}.category-track a span{color:#d7e9f7}
+.category-track a:hover,.category-track a:first-child{border-color:rgba(91,190,255,.42);background:rgba(37,148,220,.12)}
+section{color:var(--ink)}
+.featured{background:linear-gradient(180deg,rgba(8,26,45,.96),rgba(5,16,30,.98));border-bottom:1px solid rgba(119,194,255,.14)}
+.section-top h2,.manifesto h2,.keynote-panel h2,.product-info h3,.division h2,.division h3{color:#f1f7ff}
+.section-top p,.manifesto p,.keynote-panel p,.product-info p,.division p,.catalog-note,.legal-note,.disclaimer,.empty,.results-count{color:#a9bfd3}
+.product,.division,.principle,.keynote-panel,.manifesto,.catalog-toolbar,.catalog-note,.legal-note,.disclaimer,.ceo-section,.detail-specs,.specs>div,.spec,.countdown>div,.editorial-tile,.skeleton{
+ background:linear-gradient(145deg,rgba(13,42,69,.76),rgba(7,24,43,.70));
+ border:1px solid rgba(135,202,255,.23);border-radius:20px;
+ box-shadow:0 22px 58px rgba(0,7,20,.30),inset 0 1px 0 rgba(255,255,255,.10);
+ backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%)
+}
+.product:hover,.division:hover{border-color:rgba(104,201,255,.58);box-shadow:0 28px 70px rgba(0,7,20,.45),0 0 28px rgba(44,159,230,.12),inset 0 1px 0 rgba(255,255,255,.16)}
+.product-image{background:linear-gradient(145deg,#173b5b,#091a2c)}
+.product-image:after{background:linear-gradient(transparent,rgba(3,13,26,.76))}
+.product-number,.product-view{color:#e4f4ff}
+.product-info small{color:#8dd3ff}
+.concept{color:#ffd99c}
+.principle{color:#dcecff}.principle b{color:#8ed5ff}
+.countdown b{color:#f3f8ff}.countdown span{color:#8ed5ff}
+.editorial-meta{background:rgba(8,31,53,.78);border:1px solid rgba(137,205,255,.28);border-radius:16px;color:#e8f5ff;box-shadow:0 14px 36px rgba(0,8,22,.28);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+input,select,textarea{background:rgba(7,27,47,.82)!important;border:1px solid rgba(121,194,255,.30)!important;border-radius:13px!important;color:#eff8ff!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+input::placeholder,textarea::placeholder{color:#8ba8c0}
+input:focus,select:focus,textarea:focus{border-color:#64c5ff!important;box-shadow:0 0 0 4px rgba(62,173,244,.14),inset 0 1px 0 rgba(255,255,255,.08);outline:none}
+select option{background:#0b1c30;color:#edf6ff}
+.btn{border:1px solid rgba(124,202,255,.42);border-radius:999px;color:#d9efff;background:rgba(11,42,69,.66);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 12px 30px rgba(0,8,22,.2);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.btn:hover{background:rgba(23,83,125,.78);border-color:#9bdcff}
+.btn.primary{border-color:rgba(255,255,255,.32);color:#071727;background:linear-gradient(120deg,#9bdcff,#43a9e8 55%,#e9b86f);box-shadow:0 16px 36px rgba(27,143,218,.26),inset 0 1px 0 rgba(255,255,255,.52)}
+.btn.primary:hover{background:linear-gradient(120deg,#b8e7ff,#65bfff 55%,#ffd18d)}
+.favorite{background:rgba(7,27,47,.72);border:1px solid rgba(144,209,255,.45);color:#bce7ff;box-shadow:0 10px 26px rgba(0,8,22,.25);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.favorite.is-favorite{color:#071727;background:linear-gradient(135deg,#a4e1ff,#e9b86f)}
+.modal{background:rgba(0,8,20,.70);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%)}
+.modal-box{background:linear-gradient(145deg,rgba(12,39,65,.96),rgba(5,19,34,.96));border:1px solid rgba(145,210,255,.35);border-radius:24px;box-shadow:0 34px 90px rgba(0,0,0,.52),inset 0 1px 0 rgba(255,255,255,.12);backdrop-filter:blur(24px) saturate(155%);-webkit-backdrop-filter:blur(24px) saturate(155%)}
+.modal-content h2{color:#f2f8ff}.modal-content p{color:#b3c9dc}
+.close{background:rgba(9,35,59,.88);border:1px solid rgba(145,210,255,.35);color:#eaf6ff}
+footer{background:rgba(5,18,32,.90);border-top:1px solid rgba(119,194,255,.18);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.foot,.footer-whatsapp{color:#b7ccde}
+.footer-logo{background:rgba(9,34,58,.72);border:1px solid rgba(140,207,255,.24);box-shadow:0 16px 38px rgba(0,8,22,.24),inset 0 1px 0 rgba(255,255,255,.12)}
+.footer-whatsapp a{color:#9bdcff}
+.bottom-dock,.mnl-mobile-nav{background:rgba(6,24,42,.88)!important;border:1px solid rgba(134,204,255,.25)!important;box-shadow:0 18px 48px rgba(0,7,20,.42),inset 0 1px 0 rgba(255,255,255,.12)!important;backdrop-filter:blur(24px) saturate(160%)!important;-webkit-backdrop-filter:blur(24px) saturate(160%)!important}
+.mnl-mobile-nav a{color:#bdd4e7}.mnl-mobile-nav a.active{color:#8ed5ff}
+#scrollProgress{background:linear-gradient(90deg,#32aaff,#9bdcff,#f2bd78)}
+.root-media-frame{background:linear-gradient(145deg,rgba(12,42,68,.78),rgba(5,20,36,.72));border:1px solid rgba(145,210,255,.30);box-shadow:0 24px 60px rgba(0,8,22,.35),inset 0 1px 0 rgba(255,255,255,.12)}
+.root-media-frame>img,.root-media-frame>video{background:linear-gradient(145deg,#173b5b,#091a2c)}
+.root-video-waiting{color:#eaf6ff;background:rgba(8,31,53,.86);border:1px solid rgba(145,210,255,.28);box-shadow:0 14px 36px rgba(0,8,22,.28)}
+.promo-media-card h2,.contact-whatsapp h2,.promo-whatsapp h2{color:#eff7ff}
+.promo-media-card p,.contact-whatsapp p,.promo-whatsapp p{color:#b1c8dc}
+.contact-whatsapp,.promo-whatsapp{background:linear-gradient(145deg,rgba(12,42,68,.82),rgba(5,20,36,.82));border:1px solid rgba(145,210,255,.28);box-shadow:0 24px 60px rgba(0,8,22,.32),inset 0 1px 0 rgba(255,255,255,.12)}
+.footer-logo img{filter:drop-shadow(0 0 14px rgba(70,174,255,.20))}
+.whatsapp-float{color:#e9fff0;background:linear-gradient(145deg,rgba(9,43,37,.94),rgba(8,30,31,.94));border:1px solid rgba(109,230,174,.40);box-shadow:0 20px 46px rgba(0,8,22,.38),inset 0 1px 0 rgba(255,255,255,.12)}
+.whatsapp-float small{color:#a8e7c2}
+.catalog-hero .hero-bg{background-image:linear-gradient(90deg,rgba(3,12,25,.94),rgba(3,15,30,.72) 55%,rgba(3,15,30,.16)),url('affiche-mnl-industrie-nouveaux-concepts.webp');background-size:cover;background-position:center 30%;filter:saturate(.9) brightness(.64)}
+@media(max-width:700px){
+ .navlinks.open{background:rgba(5,20,36,.97);border:1px solid rgba(130,201,255,.24);border-radius:0 0 20px 20px;box-shadow:0 24px 55px rgba(0,7,20,.45);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+ .navlinks.open a{color:#e3f2ff}
+ .hero-inner{padding:24px 20px;border-radius:20px}
+ .hero-bg{background-position:58% center}
+ .product,.division,.modal-box{border-radius:18px}
+ .industrial-stamp{width:72px;height:72px;font-size:.44rem}
+}
+@media(prefers-reduced-motion:reduce){.product:hover,.division:hover,.btn:hover,.whatsapp-float:hover{transform:none}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+ .site-header,header,.hero-inner,.product,.division,.btn,.modal-box,footer,.bottom-dock{background:rgba(7,24,42,.96)}
+}

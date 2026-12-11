@@ -3126,5 +3126,277 @@ window.MNL_PRODUCTS = [
         "Hypothèses conceptuelles — paramètres à valider"
       ]
     ]
+  },
+  {
+    "id": "mnl-promo-1",
+    "name": "KIVU RIDE X",
+    "division": "Mobilité",
+    "category": "Mobilité",
+    "type": "Moto électrique urbaine",
+    "image": "apex-car.webp",
+    "tag": "Mobilité terrestre, urbaine et nautique",
+    "description": "KIVU RIDE X imagine une moto électrique silencieuse pour les trajets urbains, avec une silhouette sculptée, un rangement intégré et une interface simple pensée pour Kinshasa. Étude de design et concept de présentation, non fabriqué, non certifié et non disponible à l'achat.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Moto électrique urbaine"
+      ],
+      [
+        "Orientation de conception",
+        "Graphite, sauge, ivoire et cuivre — signature Maison MNL"
+      ],
+      [
+        "Signature du concept",
+        "KIVU RIDE X — identité propre à cette étude"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-promo-2",
+    "name": "MNL CARGO WING",
+    "division": "Aérospatial",
+    "category": "Aérospatial",
+    "type": "Drone de livraison conceptuel",
+    "image": "aerion-jet.webp",
+    "tag": "Systèmes aériens et logistique légère",
+    "description": "MNL CARGO WING explore un drone de livraison à voilure repliable pour de petits colis, avec navigation assistée et retour automatique à sa base. Étude de design et concept de présentation, non fabriqué, non certifié et non disponible à l'achat.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Drone de livraison conceptuel"
+      ],
+      [
+        "Orientation de conception",
+        "Graphite, sauge, ivoire et cuivre — signature Maison MNL"
+      ],
+      [
+        "Signature du concept",
+        "MNL CARGO WING — identité propre à cette étude"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-promo-3",
+    "name": "MNL ECHO SPHERE",
+    "division": "Image & audio",
+    "category": "Image & audio",
+    "type": "Enceinte sculpturale 360°",
+    "image": "mnl-sound-earbuds.webp",
+    "tag": "Audio, image et objets connectés",
+    "description": "MNL ECHO SPHERE est une enceinte-objet en forme de sphère ouverte, pensée comme une sculpture sonore pour le salon, en finitions ivoire et cuivre. Étude de design et concept de présentation, non fabriqué, non certifié et non disponible à l'achat.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Enceinte sculpturale 360°"
+      ],
+      [
+        "Orientation de conception",
+        "Graphite, sauge, ivoire et cuivre — signature Maison MNL"
+      ],
+      [
+        "Signature du concept",
+        "MNL ECHO SPHERE — identité propre à cette étude"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-promo-4",
+    "name": "MNL SOLAR HABITAT",
+    "division": "Habitat & lifestyle",
+    "category": "Habitat & lifestyle",
+    "type": "Habitat intelligent solaire",
+    "image": "hero-car.webp",
+    "tag": "Habitat intelligent et art de vivre",
+    "description": "MNL SOLAR HABITAT propose une maison compacte à toit solaire, ventilation naturelle et gestion connectée de l'énergie, adaptée aux climats chauds. Étude de design et concept de présentation, non fabriqué, non certifié et non disponible à l'achat.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Habitat intelligent solaire"
+      ],
+      [
+        "Orientation de conception",
+        "Graphite, sauge, ivoire et cuivre — signature Maison MNL"
+      ],
+      [
+        "Signature du concept",
+        "MNL SOLAR HABITAT — identité propre à cette étude"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-promo-5",
+    "name": "MNL CARE ATLAS",
+    "division": "Robotique",
+    "category": "Robotique",
+    "type": "Robot d'assistance conceptuel",
+    "image": "mnl-atlas-robot.webp",
+    "tag": "Robotique et assistance",
+    "description": "MNL CARE ATLAS imagine un robot d'assistance doux et lisible pour accompagner les gestes du quotidien, rappeler les rendez-vous et porter de petits objets. Étude de design et concept de présentation, non fabriqué, non certifié et non disponible à l'achat.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Robot d'assistance conceptuel"
+      ],
+      [
+        "Orientation de conception",
+        "Graphite, sauge, ivoire et cuivre — signature Maison MNL"
+      ],
+      [
+        "Signature du concept",
+        "MNL CARE ATLAS — identité propre à cette étude"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-promo-6",
+    "name": "MNL RIVER POD",
+    "division": "Mobilité",
+    "category": "Mobilité",
+    "type": "Capsule fluviale électrique",
+    "image": "hero-car.webp",
+    "tag": "Mobilité terrestre, urbaine et nautique",
+    "description": "MNL RIVER POD explore une capsule fluviale électrique pour traverser le fleuve en silence, avec cabine panoramique et accostage assisté. Étude de design et concept de présentation, non fabriqué, non certifié et non disponible à l'achat.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Capsule fluviale électrique"
+      ],
+      [
+        "Orientation de conception",
+        "Graphite, sauge, ivoire et cuivre — signature Maison MNL"
+      ],
+      [
+        "Signature du concept",
+        "MNL RIVER POD — identité propre à cette étude"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-promo-7",
+    "name": "MNL VISION AIR",
+    "division": "Numérique",
+    "category": "Numérique",
+    "type": "Lunettes intelligentes légères",
+    "image": "mnl-vision-glasses.webp",
+    "tag": "Informatique, logiciels, IA et cybersécurité",
+    "description": "MNL VISION AIR étudie des lunettes intelligentes très légères affichant seulement l'essentiel : direction, messages et traduction, sans distraire du réel. Étude de design et concept de présentation, non fabriqué, non certifié et non disponible à l'achat.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Lunettes intelligentes légères"
+      ],
+      [
+        "Orientation de conception",
+        "Graphite, sauge, ivoire et cuivre — signature Maison MNL"
+      ],
+      [
+        "Signature du concept",
+        "MNL VISION AIR — identité propre à cette étude"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
+  },
+  {
+    "id": "mnl-promo-8",
+    "name": "MNL HOME VAULT",
+    "division": "Énergie",
+    "category": "Énergie",
+    "type": "Batterie domestique design",
+    "image": "mnl-one-phone.webp",
+    "tag": "Énergie et stockage",
+    "description": "MNL HOME VAULT imagine une batterie domestique murale au design mobilier, qui stocke l'énergie solaire le jour et la restitue le soir, avec jauge lumineuse discrète. Étude de design et concept de présentation, non fabriqué, non certifié et non disponible à l'achat.",
+    "specs": [
+      [
+        "Domaine étudié",
+        "Batterie domestique design"
+      ],
+      [
+        "Orientation de conception",
+        "Graphite, sauge, ivoire et cuivre — signature Maison MNL"
+      ],
+      [
+        "Signature du concept",
+        "MNL HOME VAULT — identité propre à cette étude"
+      ],
+      [
+        "Statut technique",
+        "Hypothèses conceptuelles — paramètres à valider"
+      ]
+    ],
+    "status": "Concept virtuel, non vendu",
+    "steps": [
+      "Étudier l'usage et le besoin",
+      "Définir une architecture et une expérience",
+      "Évaluer le concept avant tout développement réel"
+    ]
   }
 ];

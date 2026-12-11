@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mnl-42.github.io/MNL-INDUSTRIE/sitemap.xml

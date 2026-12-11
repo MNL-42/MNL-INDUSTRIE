@@ -233,3 +233,86 @@ body{background:#090a0d;font-family:Inter,system-ui,sans-serif}
 }
 @media(min-width:701px) and (max-width:950px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:620px}}
 @media(prefers-reduced-motion:reduce){.mnl-mobile-nav,.product,.product-image img,.category-track{scroll-behavior:auto;transition:none!important}}
+/* === MNL INDUSTRIE — palette affiches + glassmorphisme === */
+/* Couleurs relevées sur les affiches : ivoire chaud, sauge, cuivre, graphite. */
+:root{color-scheme:light;--bg:#f6f1e7;--ivory:#fbf8f1;--ivory-2:#efe7d8;--sage:#9db09e;--sage-soft:#c9d6c7;--sage-deep:#526657;--copper:#b8734a;--copper-2:#d29a6b;--graphite:#24241f;--surface:rgba(255,252,245,.62);--surface2:rgba(255,252,245,.78);--line:rgba(184,115,74,.28);--ink:#24241f;--muted:#5c6157;--gold:#b8734a;--gold2:#8f5636;--glass:linear-gradient(135deg,rgba(255,255,255,.72),rgba(246,241,231,.42) 55%,rgba(201,214,199,.38));--glass-border:rgba(255,255,255,.72);--glass-shadow:0 20px 55px rgba(74,64,48,.16),inset 0 1px 0 rgba(255,255,255,.85),inset 0 -1px 0 rgba(184,115,74,.12)}
+html{background:#f6f1e7}
+body{background:radial-gradient(900px 560px at 88% -6%,rgba(157,176,158,.55),transparent 62%),radial-gradient(760px 520px at -8% 34%,rgba(210,154,107,.34),transparent 60%),radial-gradient(820px 620px at 104% 78%,rgba(201,214,199,.5),transparent 64%),linear-gradient(160deg,#fbf8f1 0%,#f6f1e7 46%,#ece2d2 100%);background-attachment:fixed;color:var(--ink)}
+body:before{opacity:.5;background:radial-gradient(ellipse at 82% 5%,rgba(184,115,74,.14),transparent 42%),linear-gradient(135deg,rgba(82,102,87,.06) 1px,transparent 1px);background-size:auto,44px 44px}
+::selection{background:rgba(184,115,74,.28);color:#24241f}
+:focus-visible{outline:2px solid var(--copper);outline-offset:3px;border-radius:6px}
+/* Navigation en verre dépoli */
+.site-header,header{background:rgba(251,248,241,.58);border-bottom:1px solid rgba(255,255,255,.7);box-shadow:0 12px 38px rgba(74,64,48,.12),inset 0 1px 0 rgba(255,255,255,.9);backdrop-filter:blur(20px) saturate(155%);-webkit-backdrop-filter:blur(20px) saturate(155%)}
+.site-header.header-scrolled,header.header-scrolled{background:rgba(251,248,241,.82);border-color:rgba(184,115,74,.3)}
+.logo{color:var(--graphite)}.logo-mark{border-color:rgba(184,115,74,.65);color:var(--copper);background:rgba(255,255,255,.45);box-shadow:0 10px 28px rgba(184,115,74,.2),inset 0 1px 0 #fff;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.logo small{color:var(--sage-deep)}
+.navlinks a{color:#454a41}.navlinks a:hover,.navlinks a.active{color:var(--copper)}.navlinks a:after{background:linear-gradient(90deg,var(--copper),var(--sage))}
+.nav-action{border:1px solid rgba(184,115,74,.5);border-radius:999px;color:#8f5636;background:rgba(255,255,255,.5);box-shadow:inset 0 1px 0 #fff,0 10px 26px rgba(74,64,48,.12);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav-action:hover{background:rgba(184,115,74,.14);border-color:var(--copper)}
+.hamb{border:1px solid rgba(184,115,74,.4);border-radius:12px;background:rgba(255,255,255,.55);color:var(--graphite);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+/* Hero : image conservée, voile ivoire/sauge, panneau de verre */
+.hero{background:#e9e2d3}
+.hero-bg{background-image:linear-gradient(90deg,rgba(246,241,231,.96) 0%,rgba(246,241,231,.82) 38%,rgba(201,214,199,.22) 74%,rgba(246,241,231,.08) 100%),linear-gradient(0deg,#f6f1e7 0%,transparent 30%),url('hero-car.webp');filter:saturate(.92)}
+.hero-vignette{background:linear-gradient(110deg,transparent 42%,rgba(184,115,74,.12) 100%)}
+.hero-inner{padding:34px 38px;border:1px solid var(--glass-border);border-radius:28px;background:var(--glass);box-shadow:var(--glass-shadow);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%)}
+.hero h1{color:var(--graphite)}.hero h1 span{color:var(--graphite);background:linear-gradient(92deg,#24241f 20%,#b8734a 72%,#7d8f7e);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-tagline{color:#8f5636}.hero p{color:#4c5147}
+.eyebrow,.kicker{color:#8f5636}.eyebrow:before{background:linear-gradient(90deg,var(--copper),var(--sage))}
+.hero-caption{color:#6b7163}
+.page-hero,.catalog-hero{color:var(--ink)}
+.page-hero h1,.catalog-hero h1{color:var(--graphite)}
+.page-hero p,.catalog-hero p{color:var(--muted)}
+/* Boutons verre et cuivre */
+.btn{border:1px solid rgba(184,115,74,.45);border-radius:999px;color:#7c4a2d;background:rgba(255,255,255,.55);box-shadow:inset 0 1px 0 #fff,0 12px 30px rgba(74,64,48,.13);backdrop-filter:blur(14px) saturate(150%);-webkit-backdrop-filter:blur(14px) saturate(150%);transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.78);box-shadow:inset 0 1px 0 #fff,0 18px 38px rgba(74,64,48,.18)}
+.btn.primary{border-color:rgba(255,255,255,.55);color:#fffaf3;background:linear-gradient(135deg,#c98355,#a9663d 58%,#8f5636);box-shadow:0 16px 36px rgba(184,115,74,.34),inset 0 1px 0 rgba(255,255,255,.55)}
+.btn.primary:hover{background:linear-gradient(135deg,#d29a6b,#b8734a 58%,#9a5f3a)}
+/* Bande catégories */
+.category-band{background:rgba(201,214,199,.38);border-block:1px solid rgba(255,255,255,.65);backdrop-filter:blur(16px) saturate(145%);-webkit-backdrop-filter:blur(16px) saturate(145%)}
+.category-track a{color:#45524a}.category-track a:hover{color:var(--copper)}
+/* Cartes et panneaux en verre */
+.product,.division,.principle,.keynote-panel,.manifesto,.catalog-toolbar,.catalog-note,.legal-note,.disclaimer,.ceo-section,.detail-specs,.specs>div,.spec,.countdown>div,.editorial-tile,.skeleton{background:var(--glass);border:1px solid var(--glass-border);border-radius:22px;box-shadow:var(--glass-shadow);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%)}
+.product,.division{overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s,border-color .35s}
+.product:hover,.division:hover{transform:translateY(-5px);border-color:rgba(184,115,74,.5);box-shadow:0 28px 65px rgba(74,64,48,.22),inset 0 1px 0 #fff}
+.product-info h3,.division h2,.division h3,.section-top h2,.manifesto h2,.keynote-panel h2{color:var(--graphite)}
+.product-info p,.division p,.section-top p,.manifesto p,.keynote-panel p,.catalog-note,.legal-note,.disclaimer,.empty,.results-count{color:var(--muted)}
+.product-image{background:linear-gradient(145deg,#e7ddcb,#c9d6c7)}
+.product-image img,.division img{filter:saturate(.94)}
+.division img{border-radius:16px;border:1px solid rgba(255,255,255,.7)}
+.principle{color:#454a41}.principle b{color:var(--copper)}
+.countdown b{color:var(--graphite)}.countdown span{color:var(--sage-deep)}
+.editorial-meta{background:rgba(251,248,241,.66);border:1px solid rgba(255,255,255,.75);border-radius:16px;color:var(--graphite);box-shadow:0 14px 36px rgba(74,64,48,.16);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+/* Formulaires et recherche */
+input,select,textarea{background:rgba(255,255,255,.62)!important;border:1px solid rgba(184,115,74,.34)!important;border-radius:14px!important;color:var(--ink)!important;box-shadow:inset 0 1px 0 #fff;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+input::placeholder,textarea::placeholder{color:#8a8f83}
+input:focus,select:focus,textarea:focus{border-color:var(--copper)!important;box-shadow:0 0 0 4px rgba(184,115,74,.16),inset 0 1px 0 #fff;outline:none}
+.favorite{background:rgba(251,248,241,.72);border:1px solid rgba(255,255,255,.8);color:#8f5636;box-shadow:0 10px 26px rgba(74,64,48,.16);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.favorite.is-favorite{color:#fff;background:linear-gradient(135deg,#c98355,#a9663d)}
+/* Modale */
+.modal{background:rgba(66,70,60,.34);backdrop-filter:blur(14px) saturate(135%);-webkit-backdrop-filter:blur(14px) saturate(135%)}
+.modal-box{background:linear-gradient(145deg,rgba(255,252,245,.88),rgba(246,241,231,.76));border:1px solid rgba(255,255,255,.85);border-radius:26px;box-shadow:0 34px 90px rgba(52,48,38,.3),inset 0 1px 0 #fff;backdrop-filter:blur(24px) saturate(155%);-webkit-backdrop-filter:blur(24px) saturate(155%)}
+.modal-content h2{color:var(--graphite)}.modal-content p{color:var(--muted)}
+.close{background:rgba(255,255,255,.7);border:1px solid rgba(184,115,74,.35);color:var(--graphite);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+/* Pied de page et navigation mobile */
+footer{background:rgba(201,214,199,.34);border-top:1px solid rgba(255,255,255,.68);backdrop-filter:blur(18px) saturate(145%);-webkit-backdrop-filter:blur(18px) saturate(145%)}
+.foot{color:#4c5147}.foot b{color:var(--graphite)}
+.bottom-dock,.mnl-mobile-nav{background:rgba(251,248,241,.72)!important;border:1px solid rgba(255,255,255,.82)!important;box-shadow:0 18px 48px rgba(74,64,48,.2),inset 0 1px 0 #fff!important;backdrop-filter:blur(24px) saturate(160%)!important;-webkit-backdrop-filter:blur(24px) saturate(160%)!important}
+.mnl-mobile-nav a{color:#565c50}.mnl-mobile-nav a.active{color:var(--copper)}
+#scrollProgress{background:linear-gradient(90deg,var(--sage),var(--copper))}
+/* Repli sans backdrop-filter : verre plus opaque, lisibilité conservée */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+.site-header,header,.hero-inner,.product,.division,.btn,.modal-box,footer{background:rgba(251,248,241,.96)}
+}
+/* Mobile : aucun débordement, panneaux respirants */
+@media(max-width:700px){
+.container{width:min(var(--max),calc(100% - 32px))}
+.hero-inner{padding:24px 20px;border-radius:22px}
+.navlinks.open{background:rgba(251,248,241,.92);border:1px solid rgba(255,255,255,.8);border-radius:0 0 22px 22px;box-shadow:0 24px 55px rgba(74,64,48,.2);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+.navlinks.open a{color:#3f453c}
+.product,.division,.modal-box{border-radius:18px}
+}
+@media(prefers-reduced-motion:reduce){
+*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+.product:hover,.division:hover,.btn:hover{transform:none}
+}
+
